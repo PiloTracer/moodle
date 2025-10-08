@@ -42,8 +42,8 @@ $CFG->dbtype    = 'pgsql';                  // 'pgsql', 'mariadb', 'mysqli', 'au
 $CFG->dblibrary = 'native';                 // 'native' only at the moment
 $CFG->dbhost    = 'localhost';              // eg 'localhost' or 'db.isp.com' or IP
 $CFG->dbname    = 'moodle';                 // database name, eg moodle
-$CFG->dbuser    = 'username';               // your database username
-$CFG->dbpass    = 'password';               // your database password
+$CFG->dbuser    = 'moodle';               // your database username
+$CFG->dbpass    = 'moodlepw';               // your database password
 $CFG->prefix    = 'mdl_';                   // prefix to use for all table names
 $CFG->dboptions = [
     'dbpersist' => false,                   // Should persistent database connections be
@@ -56,7 +56,7 @@ $CFG->dboptions = [
                                             //   (please note mysql is always using socket
                                             //   if dbhost is 'localhost' - if you need
                                             //   local port connection use '127.0.0.1')
-    'dbport'    => '',                      // The TCP port number to use when connecting
+    'dbport'    => '5432',                      // The TCP port number to use when connecting
                                             //   to the server. Keep empty string for the
                                             //   default port
     'dbhandlesoptions' => false,            // On PostgreSQL poolers like pgbouncer don't
